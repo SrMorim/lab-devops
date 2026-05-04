@@ -1,2 +1,2 @@
 # lab-devops
-Atualizacao de brench
+### Entrega de Atividade Git e Versionamento da Unidade 2
